@@ -6,9 +6,8 @@
 CXX      = g++
 CXXFLAGS = -Wall -Wextra -std=c++17 -Iinclude -g
 
-# Bibliothèques pour l'édition de liens (à décommenter à l'étape 5 pour SFML)
-LDFLAGS  =
-# LDFLAGS = -lsfml-graphics -lsfml-window -lsfml-system
+# Bibliothèques pour l'édition de liens (SFML pour l'interface graphique)
+LDFLAGS  = -lsfml-graphics -lsfml-window -lsfml-system
 
 # 2. Fichiers source, en-têtes et objets générés automatiquement
 SRC      = $(wildcard src/*.cpp)
